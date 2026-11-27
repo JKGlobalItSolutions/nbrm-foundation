@@ -1,0 +1,47 @@
+[33mcommit c75442857fb37d970a10f09b23d40df14ac3f920[m
+Author:     Dhanushp0423 <dhanushp0408@gmail.com>
+AuthorDate: Sat Nov 21 11:43:39 2026 +0530
+Commit:     Dhanushp0423 <dhanushp0408@gmail.com>
+CommitDate: Sat Nov 21 11:43:39 2026 +0530
+
+    Final  website changes
+
+ Busy Community Clinic Registration Hall.png        | Bin [31m0[m -> [32m2547051[m bytes
+ CNAME                                              |   1 [32m+[m
+ Community Donation Ceremony in Classroom.png       | Bin [31m0[m -> [32m2745992[m bytes
+ ...unity Medical Ceremony with Candle Lighting.png | Bin [31m0[m -> [32m2152200[m bytes
+ Community Sunrise Foundation Logo.png              | Bin [31m0[m -> [32m1212655[m bytes
+ PROFILE.jpeg                                       | Bin [31m0[m -> [32m20405[m bytes
+ School Ceremony Shawl Presentation.png             | Bin [31m0[m -> [32m2852923[m bytes
+ School Community Photo at a Teal School.png        | Bin [31m0[m -> [32m3128532[m bytes
+ Seedling Sunrise Trust Emblem.png                  | Bin [31m0[m -> [32m1199853[m bytes
+ about.css                                          | 438 [32m++++++++++++[m
+ about.html                                         | 194 [32m++++++[m
+ about.js                                           |  21 [32m+[m
+ awarw.png                                          | Bin [31m0[m -> [32m2519605[m bytes
+ comunity.png                                       | Bin [31m0[m -> [32m2540132[m bytes
+ contact.css                                        | 288 [32m++++++++[m
+ contact.html                                       | 153 [32m++++[m
+ contact.js                                         |  47 [32m++[m
+ donate.css                                         | 303 [32m++++++++[m
+ donation.html                                      | 226 [32m++++++[m
+ enviro.png                                         | Bin [31m0[m -> [32m2382057[m bytes
+ events.png                                         | Bin [31m0[m -> [32m2893373[m bytes
+ galery-edu.png                                     | Bin [31m0[m -> [32m2907499[m bytes
+ gallery.css                                        | 304 [32m++++++++[m
+ gallery.html                                       | 109 [32m+++[m
+ gallery.js                                         |  28 [32m+[m
+ gallery.png                                        | Bin [31m0[m -> [32m2964468[m bytes
+ gelary.png                                         | Bin [31m0[m -> [32m2930806[m bytes
+ horizontal.png                                     | Bin [31m0[m -> [32m3015814[m bytes
+ index.html                                         | 300 [32m++++++++[m
+ king maker.jpeg                                    | Bin [31m0[m -> [32m542035[m bytes
+ ministries.css                                     | 355 [32m++++++++++[m
+ ministries.html                                    | 175 [32m+++++[m
+ ministries.js                                      |  17 [32m+[m
+ scan.jpeg                                          | Bin [31m0[m -> [32m29150[m bytes
+ school.png                                         | Bin [31m0[m -> [32m2642669[m bytes
+ style.css                                          | 774 [32m+++++++++++++++++++++[m
+ trust video.mp4                                    | Bin [31m0[m -> [32m7977996[m bytes
+ voluters.png                                       | Bin [31m0[m -> [32m2725061[m bytes
+ 38 files changed, 3733 insertions(+)
